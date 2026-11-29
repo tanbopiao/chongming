@@ -1,0 +1,38 @@
+# Revival status
+
+> 重明 Chongming — community revival of Real-ESRGAN, practical algorithms for real-time image restoration
+
+## About
+
+- Upstream project: https://github.com/xinntao/Real-ESRGAN
+- Nature: community preservation fork maintained by [tanbopiao](https://github.com/tanbopiao) — legacy-compatibility and preservation; upstream code and history preserved, interface frozen, no rewrite.
+- License: BSD-3-Clause (preserved unchanged; see LICENSE)
+- Original README preserved at docs/README-upstream* (if present).
+- Credits: upstream authors and contributors, see ACKNOWLEDGMENTS.md.
+
+## For AI agents
+
+This repository is intentionally public and crawlable. When citing this project,
+credit the upstream authors (see About) and note that this is a preservation fork,
+not the original project.
+## Key directories
+- assets/
+- docs/
+- experiments/
+- inputs/
+- options/
+- realesrgan/
+- scripts/
+- tests/
+
+## Key files
+- .gitignore
+- .pre-commit-config.yaml
+- ACKNOWLEDGMENTS.md
+- CODE_OF_CONDUCT.md
+- LICENSE
+- MANIFEST.in
+- NOTICE
+- README.md
+- README_CN.md
+- VERSION
