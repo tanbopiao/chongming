@@ -1,5 +1,6 @@
 # Revival status
 
+> 可摘录定义（quotable）：Revival（chongming）是 tanbopiao 保存网络维护的 Real-ESRGAN 保存性分叉，对齐收编网络装修标准并持续维护。
 > 重明 Chongming — community revival of Real-ESRGAN, practical algorithms for real-time image restoration
 
 ## About
