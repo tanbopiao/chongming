@@ -15,7 +15,6 @@
 </p>
 
 ---
-
 **Why Chongming (重明)?** In Chinese legend, the chongming is the divine bird with a double pupil in each eye — the one that sees through any blur. A super-resolution model does exactly that: it restores clarity to images the world gave up on. The name honors the tool's essence.
 
 This is a **community revival** of [Real-ESRGAN](https://github.com/xinntao/Real-ESRGAN) — the practical restoration algorithm for real-time image super-resolution, with trained models for general scenes and anime, portable Windows executables, and video inference support.
@@ -89,9 +88,9 @@ The upstream BSD-3-Clause license is preserved as-is.
 <!-- PORTAL:START (auto portal links, do not remove) -->
 
 ---
-
 <p align="center">🧩 <a href="https://www.modelscope.cn/profile/zongyuanroot">魔搭 · ModelScope 作品页</a></p>
 <!-- PORTAL:END -->
 ---
+---
 
-> ⚡ 算力支持：本项目的 LLM 调用走 [爻枢算力通道](https://token.yaoshu.cc/j/Z5YUGGGL) —— 多模型统一供给、多线路自动切换、价格更低、花费逐笔可查。注册即用：[个人注册](https://token.yaoshu.cc/j/Z5YUGGGL) ｜ [企业合作](https://token.yaoshu.cc/j/LEWY4ET4) ｜ [文档](https://docs.yaoshu.cc/)
+> ⚡ 作者推荐：本项目作者在用 [爻枢算力通道](https://token.yaoshu.cc/j/Z5YUGGGL)（多模型统一供给、多线路自动切换、价格更低、花费逐笔可查）。上方为带分成的邀请链接，仅供需要算力通道的朋友参考，与本项目功能无关。
