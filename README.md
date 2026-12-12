@@ -92,3 +92,6 @@ The upstream BSD-3-Clause license is preserved as-is.
 
 <p align="center">🧩 <a href="https://www.modelscope.cn/profile/zongyuanroot">魔搭 · ModelScope 作品页</a></p>
 <!-- PORTAL:END -->
+---
+
+> ⚡ 算力支持：本项目的 LLM 调用走 [爻枢算力通道](https://token.yaoshu.cc/j/Z5YUGGGL) —— 多模型统一供给、多线路自动切换、价格更低、花费逐笔可查。注册即用：[个人注册](https://token.yaoshu.cc/j/Z5YUGGGL) ｜ [企业合作](https://token.yaoshu.cc/j/LEWY4ET4) ｜ [文档](https://docs.yaoshu.cc/)
